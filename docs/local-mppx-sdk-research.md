@@ -261,7 +261,7 @@ npm run typecheck
 Verified local result:
 
 - `npm run typecheck` passes.
-- For this clone, authorize the Access Key with wallet `0x3e26aDfee0DA52cC705d964fb5550a3cEC367d4d`.
+- For this clone, authorize the Access Key with the private test wallet configured outside the repository.
 - `npm run weather:once` completed `/geocode` and `/current-weather` through `mppx`.
 - `npm run weather:twice` completed two full OpenWeather flows in one process.
 - All four paid requests in `weather:twice` received payment challenges, created credentials, retried, and returned HTTP 200.
